@@ -1,10 +1,10 @@
-![Dashboard](./screenshots/c1.png)
+![Clients Manager](./screenshots/c1.png)
 
 # Clients Manager
 
-Study project for a simple client management system built with Django.
+Projeto de estudo de um sistema simples de gerenciamento de clientes construído com Django.
 
-## Tech Stack
+## Tecnologias
 
 * Django
 * Python
@@ -15,12 +15,11 @@ Study project for a simple client management system built with Django.
 
 ## Status
 
-In development.
+Em desenvolvimento.
 
-## Features
+## Funcionalidades
 
-* Client registration
-* Client list and management
-* Basic CRUD operations
-* Simple and organized interface
-
+* Cadastro de clientes
+* Listagem e gerenciamento de clientes
+* Operações básicas de CRUD
+* Interface simples e organizada
